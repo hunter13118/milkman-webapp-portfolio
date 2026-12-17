@@ -93,7 +93,7 @@ export const projects = [
       'FSRS spaced repetition review mode',
     ],
     showcasePath: siteUrls.gyokanApp,
-    repoPath: 'https://github.com/hunter13118/gyokan',
+    repoPath: 'https://github.com/CodeHunterLLC/gyokan',
     liveLabel: 'Open Gyōkan',
   },
   {
@@ -108,7 +108,7 @@ export const projects = [
       'Library + player dual-view UX',
     ],
     showcasePath: siteUrls.ebookAvPlayerApp,
-    repoPath: 'https://github.com/hunter13118/ebookavplayer',
+    repoPath: 'https://github.com/CodeHunterLLC/ebookavplayer',
     liveLabel: 'Open Ebook AV',
   },
   {
