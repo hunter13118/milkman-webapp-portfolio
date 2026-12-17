@@ -1,0 +1,23 @@
+# Preview-only Worker for the hub-preview branch.
+# Cloudflare never makes preview links for a Worker that uses a Durable Object,
+# so this branch also deploys to its own Worker without one:
+#   https://milkman-webapp-portfolio-preview.hunter13118.workers.dev
+# Built by a separate Workers Builds trigger: npx wrangler deploy --config wrangler.preview.toml
+# Production (wrangler.toml, branch main) is not affected.
+# No KV, R2, queues or Durable Objects here, so the preview never touches live data
+# or steals jobs from the production queue consumer. API routes that need them won't work.
+name = "milkman-webapp-portfolio-preview"
+main = "worker.js"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+account_id = "c41c7b1bb8131ac32f61a61253b928bd"
+workers_dev = true
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[vars]
+VITE_CLERK_PUBLISHABLE_KEY = "pk_test_YnVyc3RpbmctdGFycG9uLTY1LmNsZXJrLmFjY291bnRzLmRldiQ"
+EXTRACT_SKIP_GEMINI = "true"
