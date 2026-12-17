@@ -3,9 +3,9 @@ import { profile } from '../data/profile.js';
 
 export default function Nav() {
   const { pathname } = useLocation();
-  const onHome = pathname === '/';
+  const onHome = pathname === '/about';
 
-  const sectionHref = (id) => (onHome ? `#${id}` : `/#${id}`);
+  const sectionHref = (id) => (onHome ? `#${id}` : `/about#${id}`);
 
   return (
     <header className="nav">
@@ -25,10 +25,10 @@ export default function Nav() {
             <a href={sectionHref('contact')}>Contact</a>
           </>
         ) : (
-          <Link to="/">Home</Link>
+          <Link to="/about">About</Link>
         )}
-        <NavLink to="/projects" className={({ isActive }) => (isActive ? 'nav-active' : undefined)}>
-          Projects
+        <NavLink to="/work" className={({ isActive }) => (isActive ? 'nav-active' : undefined)}>
+          Work
         </NavLink>
       </nav>
     </header>

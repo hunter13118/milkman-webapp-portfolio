@@ -1,7 +1,7 @@
 import { catalogProjects } from '../data/projects.js';
 import ProjectCard from '../components/ProjectCard.jsx';
 
-export default function ProjectsPage() {
+export default function WorkPage() {
   return (
     <div className="projects-page">
       <header className="page-header">

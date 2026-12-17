@@ -1,7 +1,8 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import Layout from './components/Layout.jsx';
-import HomePage from './pages/HomePage.jsx';
-import ProjectsPage from './pages/ProjectsPage.jsx';
+import HubPage from './pages/HubPage.jsx';
+import AboutPage from './pages/AboutPage.jsx';
+import WorkPage from './pages/WorkPage.jsx';
 import './App.css';
 
 export default function App() {
@@ -9,8 +10,10 @@ export default function App() {
     <BrowserRouter>
       <Routes>
         <Route element={<Layout />}>
-          <Route index element={<HomePage />} />
-          <Route path="projects" element={<ProjectsPage />} />
+          <Route index element={<HubPage />} />
+          <Route path="about" element={<AboutPage />} />
+          <Route path="work" element={<WorkPage />} />
+          <Route path="projects" element={<Navigate to="/work" replace />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>

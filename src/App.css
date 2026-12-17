@@ -713,13 +713,12 @@ main {
   border-top: 1px solid var(--border);
 }
 
-.footer-private {
-  margin-top: 0.5rem;
-  font-size: 0.8rem;
-}
-
-.footer-private a {
-  color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
+.hub-page { padding: 0 clamp(1rem, 4vw, 2rem) 3rem; max-width: 72rem; margin: 0 auto; }
+.hub-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.5rem; }
+.hub-tile { display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; color: inherit; text-decoration: none; background: rgba(255,255,255,0.02); transition: transform .15s, border-color .15s; }
+a.hub-tile:hover, a.hub-tile:focus-visible { transform: translateY(-3px); border-color: var(--accent); }
+.hub-tile-img { width: 100%; aspect-ratio: 8 / 5; object-fit: cover; display: block; }
+.hub-tile-body { padding: 1rem 1.1rem 1.25rem; }
+.hub-tile-body h2 { margin: 0 0 .35rem; font-size: 1.15rem; }
+.hub-tile-body p { margin: 0; color: var(--muted); font-size: .92rem; }
+.hub-soon { display: inline-block; margin-top: .6rem; font-size: .75rem; color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: .1rem .6rem; }

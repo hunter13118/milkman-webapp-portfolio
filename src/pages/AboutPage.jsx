@@ -18,7 +18,7 @@ function Hero() {
             Resume
           </a>
         ) : null}
-        <Link to="/projects" className="btn btn-ghost">
+        <Link to="/work" className="btn btn-ghost">
           All projects
         </Link>
       </div>
@@ -62,7 +62,7 @@ function FeaturedProjects() {
           <h2 className="section-title">Featured work</h2>
           <p className="section-lead section-lead-tight">
             Flagship systems with preview.{' '}
-            <Link to="/projects" className="inline-link">
+            <Link to="/work" className="inline-link">
               Seven more projects
             </Link>{' '}
             — demos, PWAs, and tools — on the catalog page.
@@ -150,7 +150,7 @@ function Contact() {
   );
 }
 
-export default function HomePage() {
+export default function AboutPage() {
   return (
     <>
       <Hero />

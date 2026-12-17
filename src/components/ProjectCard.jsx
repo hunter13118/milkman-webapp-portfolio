@@ -136,7 +136,7 @@ export default function ProjectCard({ project, variant = 'full' }) {
 
 export function ProjectsCatalogLink() {
   return (
-    <Link to="/projects" className="btn btn-ghost">
+    <Link to="/work" className="btn btn-ghost">
       View all projects →
     </Link>
   );
