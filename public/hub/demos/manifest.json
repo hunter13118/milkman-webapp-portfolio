@@ -1,0 +1,23 @@
+{
+  "about": "Demo clips shown behind each /projects/<slug>/ sign-in screen. Public-domain material only; see docs/demo-videos.md. An entry with no sources and no poster shows nothing. Add ?demo=test to an app URL to load the test pattern.",
+  "clips": {
+    "gyokan": {
+      "caption": "Preview: Botchan by Natsume Soseki, Japanese and English side by side (public domain)",
+      "sources": [],
+      "portrait": null,
+      "poster": null
+    },
+    "ebookavplayer": {
+      "caption": "Preview: Alice's Adventures in Wonderland with John Tenniel's illustrations (public domain)",
+      "sources": [],
+      "portrait": null,
+      "poster": null
+    },
+    "_test": {
+      "caption": "Test pattern, not a real demo: checks the video slot",
+      "sources": [{ "src": "/hub/demos/_test-pattern.mp4", "type": "video/mp4" }],
+      "portrait": null,
+      "poster": "/hub/demos/_test-pattern-poster.webp"
+    }
+  }
+}

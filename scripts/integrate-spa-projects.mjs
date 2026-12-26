@@ -44,6 +44,7 @@ const TEMPLATE_FILES = [
   "portfolioClerk.jsx",
   "geminiCapability.js",
   "GeminiKeyModal.jsx",
+  "demoBackdrop.jsx",
 ];
 
 function syncPortfolioTemplates(appRoot) {
