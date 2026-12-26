@@ -30,6 +30,9 @@ export default function Nav() {
         <NavLink to="/work" className={({ isActive }) => (isActive ? 'nav-active' : undefined)}>
           Work
         </NavLink>
+        <NavLink to="/services" className={({ isActive }) => (isActive ? 'nav-active' : undefined)}>
+          Hire me
+        </NavLink>
       </nav>
     </header>
   );

@@ -25,6 +25,21 @@ const tiles = [
     image: '/hub/media-factory.svg',
     href: null, // no public page yet
   },
+  {
+    id: 'studio',
+    name: 'The Studio',
+    blurb: 'The engine room. A self-hosted AI studio that reads a whole book, picks its best moments and paints them, on one home GPU.',
+    image: '/hub/studio.svg',
+    href: null, // gallery page not built yet
+  },
+  {
+    id: 'manga-sync',
+    name: 'Manga Sync',
+    blurb: "Read the light novel, see the manga. Every panel lined up with the book's text and its audiobook.",
+    image: '/hub/manga-sync.svg',
+    href: null, // demo clip not recorded yet
+  },
+  // CloudPilot is left out until Hunter decides: keep it, swap it for Co-Pilot Sonar, or drop it.
 ];
 
 function Tile({ tile }) {
@@ -61,6 +76,10 @@ export default function HubPage() {
           <Tile key={t.id} tile={t} />
         ))}
       </div>
+      <Link className="hub-services-strip" to="/services">
+        <strong>Small business? Get a site you actually own.</strong>
+        <span>No monthly fees. Pay a flat price or trade. See how it works</span>
+      </Link>
     </div>
   );
 }

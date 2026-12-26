@@ -722,3 +722,24 @@ a.hub-tile:hover, a.hub-tile:focus-visible { transform: translateY(-3px); border
 .hub-tile-body h2 { margin: 0 0 .35rem; font-size: 1.15rem; }
 .hub-tile-body p { margin: 0; color: var(--muted); font-size: .92rem; }
 .hub-soon { display: inline-block; margin-top: .6rem; font-size: .75rem; color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: .1rem .6rem; }
+
+.hub-services-strip { display: flex; flex-wrap: wrap; gap: .4rem 1rem; align-items: baseline; justify-content: space-between; margin-top: 2rem; padding: 1.1rem 1.3rem; border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 14px; background: var(--bg-card); color: var(--text); text-decoration: none; transition: border-color .15s; }
+.hub-services-strip span { color: var(--muted); font-size: .92rem; }
+.hub-services-strip:hover, .hub-services-strip:focus-visible { border-color: var(--accent); }
+
+.services-kicker { margin: 0 0 .5rem; color: var(--accent-2); font-weight: 600; font-size: .85rem; letter-spacing: .04em; text-transform: uppercase; }
+.services-hero .page-title { font-size: clamp(2rem, 5vw, 2.8rem); max-width: 44rem; }
+.services-hero .page-lead { margin-bottom: 1.5rem; }
+.services-list, .services-steps { margin: 0; padding-left: 1.25rem; max-width: 44rem; line-height: 1.7; }
+.services-list li, .services-steps li { margin-bottom: .45rem; }
+.services-contact { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.25rem; margin-top: 1.5rem; text-align: left; }
+.services-contact-card { padding: 1.25rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-card); }
+.services-contact-card h3 { margin: 0 0 .3rem; font-size: 1.05rem; }
+.services-contact-card p { margin: 0 0 .8rem; color: var(--muted); font-size: .92rem; }
+.services-form { display: grid; gap: .7rem; }
+.services-form label { display: grid; gap: .25rem; font-size: .85rem; color: var(--muted); }
+.services-form input, .services-form textarea { font: inherit; color: var(--text); background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 10px; padding: .55rem .7rem; }
+.services-form button { justify-self: start; cursor: pointer; }
+.services-form button:disabled { opacity: .5; cursor: not-allowed; transform: none; }
+.services-form-error { color: #f87171; font-size: .85rem; margin: 0; }
+.services-form-done { color: var(--accent-2); }

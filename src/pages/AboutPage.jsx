@@ -145,6 +145,7 @@ function Contact() {
         <a href={profile.github} target="_blank" rel="noreferrer">
           GitHub
         </a>
+        <Link to="/services">Small business? Hire me</Link>
       </div>
     </section>
   );

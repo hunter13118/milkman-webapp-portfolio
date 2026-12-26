@@ -3,6 +3,7 @@ import Layout from './components/Layout.jsx';
 import HubPage from './pages/HubPage.jsx';
 import AboutPage from './pages/AboutPage.jsx';
 import WorkPage from './pages/WorkPage.jsx';
+import ServicesPage from './pages/ServicesPage.jsx';
 import './App.css';
 
 export default function App() {
@@ -13,6 +14,7 @@ export default function App() {
           <Route index element={<HubPage />} />
           <Route path="about" element={<AboutPage />} />
           <Route path="work" element={<WorkPage />} />
+          <Route path="services" element={<ServicesPage />} />
           <Route path="projects" element={<Navigate to="/work" replace />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
